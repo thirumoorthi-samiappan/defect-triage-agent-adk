@@ -1,0 +1,9 @@
+Flask[async]
+google-generativeai
+python-dotenv
+google-adk
+cloud-sql-python-connector[pg8000]
+sqlalchemy
+pandas
+pgvector
+gunicorn
